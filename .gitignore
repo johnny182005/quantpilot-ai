@@ -1,20 +1,24 @@
 # Dependencies
 node_modules/
-frontend/node_modules/
 
 # Build output
 frontend/dist/
 
-# Python
+# Root-level Python virtual environment
+/venv/
+
+# Backend venv internals (keep .py source files)
+backend/venv/Include/
+backend/venv/Lib/
+backend/venv/Scripts/
+backend/venv/share/
+backend/venv/pyvenv.cfg
+backend/venv/__pycache__/
+
+# Python bytecode
 __pycache__/
 *.pyc
 *.pyo
-venv/
-.venv/
-backend/venv/Lib/
-backend/venv/Scripts/
-backend/venv/Include/
-backend/venv/pyvenv.cfg
 
 # IDE
 .vscode/
