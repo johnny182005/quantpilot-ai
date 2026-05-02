@@ -7,7 +7,7 @@ import Loader from './components/Loader';
 import ErrorMessage from './components/ErrorMessage';
 import Footer from './components/Footer';
 
-const API_BASE = 'http://127.0.0.1:8000';
+const API_BASE = 'https://quantpilot-ai-1.onrender.com';
 
 function App() {
   const [ticker, setTicker] = useState('');
